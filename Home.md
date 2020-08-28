@@ -1,7 +1,7 @@
 Welcome to the Synapse-HandsOn-QuickStart wiki!
 
 
-(https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ws1.png)
+!(https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ws1.png)
 
 (https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ws2.png)
 

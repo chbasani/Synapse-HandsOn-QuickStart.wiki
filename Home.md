@@ -1,2 +1,3 @@
 Welcome to the Synapse-HandsOn-QuickStart wiki!
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBCBr7Fg6UCU%2Fmaxresdefault.jpg&imgrefurl=https%3A%2F%2Fm.youtube.com%2Fwatch%3Fv%3DBCBr7Fg6UCU&tbnid=C3x4uu_Gg-Ae4M&vet=12ahUKEwil4NCJvL7rAhVQDq0KHcCUBkgQMygJegUIARDqAQ..i&docid=JN6fbZKnThdmAM&w=1280&h=720&q=doodle&ved=2ahUKEwil4NCJvL7rAhVQDq0KHcCUBkgQMygJegUIARDqAQ)
+
+![US](https://standardflags.com/shop/wp-content/uploads/2013/01/Nylon-American-Flag-closeup-1.jpg)

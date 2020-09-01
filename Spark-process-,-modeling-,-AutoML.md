@@ -1,4 +1,5 @@
-
+# Spark process for reading different file formats:
+Spark process for reading parquet file:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp1.png)
 

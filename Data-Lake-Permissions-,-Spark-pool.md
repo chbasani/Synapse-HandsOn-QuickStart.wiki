@@ -14,7 +14,7 @@ Below are the screenshots for the
 *Creation of the spark pool for the execution of the file. 
 
 
-
+# Create a datalake with appropriate access roles :
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl1.png)
 
 -----
@@ -73,7 +73,7 @@ Below are the screenshots for the
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl15.png)
 
------
+# Creation of the workspace:
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl16.png)
 
@@ -114,7 +114,7 @@ Below are the screenshots for the
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl26.png)
 
 
-Spark code (with the right click of the file )  to explore the data : 
+# Spark code (with the right click of the file )  to explore the data : 
 
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl27.png)

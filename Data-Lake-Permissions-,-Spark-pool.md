@@ -1,3 +1,20 @@
+**Synapse workspace creation with a Datalake provisioned earlier. **
+
+Please read the help document below  that helps with the permissions / roles information for the Synapse workspace access. 
+
+https://docs.microsoft.com/en-us/azure/synapse-analytics/sql/access-control
+
+Below are the screenshots for the 
+1.	Datalake creation . (Novartis internal Datalake could be used instead of creating one ). 
+2.	IAM  - Roles 
+3.	Synpase workspace creation
+4.	Accessing the datalake from workspace
+5.	Browsing the datalake (file system , upload the files ) 
+6.	Right click functionality which generates the needed code for Sql or spark. 
+*Creation of the spark pool for the execution of the file. 
+
+
+
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl1.png)
 
 -----

@@ -5,7 +5,7 @@ Please read the help document below  that helps with the permissions / roles inf
 https://docs.microsoft.com/en-us/azure/synapse-analytics/sql/access-control
 
 Below are the screenshots for the 
-1.	Datalake creation . (Novartis internal Datalake could be used instead of creating one ). 
+1.	Datalake creation . (Customer scubscription internal Datalake could be used instead of creating one ). 
 2.	IAM  - Roles 
 3.	Synpase workspace creation
 4.	Accessing the datalake from workspace
@@ -113,7 +113,9 @@ Below are the screenshots for the
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl26.png)
 
------
+
+Spark code (with the right click of the file )  to explore the data : 
+
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dl27.png)
 

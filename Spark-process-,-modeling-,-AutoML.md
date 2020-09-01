@@ -1,12 +1,13 @@
-# Spark process for reading parquet file:
+# Spark process for reading different file formats:
+Spark process for reading parquet file:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp1.png)
 
-# Spark process for reading csv file:
+Spark process for reading csv file:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp2.png)
 
-# Spark process for reading json file:
+Spark process for reading json file:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp3.png)
 
@@ -14,7 +15,7 @@
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp4.png)
 
-# Sql table to load into Spark Dataframe
+Sql table to load into Spark Dataframe
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/sp5.png)
 

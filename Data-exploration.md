@@ -27,15 +27,15 @@ sample files for demo in the Datasets folder
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/de10.png)
 
-# Create External table in the using On-demand sql pool  
-
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/de11.png)
+
+# Create External table in the using On-demand sql pool  
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/de12.png)
 
-# Bulk Load process to a SQL pool
-
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/de13.png)
+
+# Bulk Load process to a SQL pool
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/de14.png)
 

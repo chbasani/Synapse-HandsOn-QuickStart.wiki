@@ -53,34 +53,35 @@ Import the code from Scripts folder
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml2.png)
 
------
+Spark AML workspace details:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml3.png)
 
-Spark AML workspace details:
+
+Creating a cluster in the AML workspace:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml4.png)
 
-Creating a cluster in the AML workspace:
-![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml5.png)
-
 Cluster created in the AML workspace can be seen here :
-
-![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml6.png)
+![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml5.png)
 
 Run the code in the Synapse workspace:
 
+![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml6.png)
+
+
+
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml7.png)
 
-AutoMLConfig detail:
+
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml8.png)
 
------
+Remote run execution details:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml9.png)
 
-Remote run execution details:
+AutoMLConfig detail:
 
 ![1](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/ml10.png)
 

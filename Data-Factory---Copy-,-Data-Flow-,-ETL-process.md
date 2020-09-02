@@ -1,3 +1,11 @@
+1. 1. Create a Data factory pipeline 
+2. 1. Publish it to workspace 
+3. 1. Debug using Trigger Now 
+4. 1. Go to Manage hub 
+5. 1. Process flow (to check the status /error)
+
+# Copy data - XML data
+
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/df1.png)
 
 ----
@@ -44,7 +52,7 @@
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/df12.png)
 
-----
+# Data Flow component
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dff1.png)
 
@@ -104,7 +112,7 @@
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dff15.png)
 
-----
+# ETL Pipeline
 
 ![](https://github.com/chbasani/Synapse-HandsOn-QuickStart/blob/master/docs/image/dfe1.png)
 
